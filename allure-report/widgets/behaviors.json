@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"1724fdd7124c85e0455777b54d793883","name":"Courier API","statistic":{"failed":1,"broken":0,"skipped":0,"passed":1,"unknown":0,"total":2}},{"uid":"223d4582b664bcc5617c47f2c76ad177","name":"Orders API","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}

@@ -1,0 +1,5 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"0","Courier API","1","Login courier","3","0","","0"
+"0","Orders API","0","Create order","4","0","","0"
+"0","Orders API","0","Get orders list","1","0","","0"
+"0","Courier API","0","Create courier","4","0","","0"
