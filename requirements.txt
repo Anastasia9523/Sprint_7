@@ -1,0 +1,8 @@
+pytest==9.0.1
+requests==2.32.5
+
+allure-pytest==2.15.0
+allure-python-commons==2.15.0
+
+pluggy==1.6.0
+iniconfig==2.3.0
